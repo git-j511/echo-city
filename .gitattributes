@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.wav binary
+*.pptx binary
+*.mp4 binary
+template/** -text linguist-generated
+template/parts.json text eol=lf
